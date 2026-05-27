@@ -1,0 +1,23 @@
+{
+  "name": "游历SwimLog",
+  "short_name": "SwimLog",
+  "description": "泳姿闯关与游泳训练成长记录应用",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eefbff",
+  "theme_color": "#0b8fb3",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
